@@ -1,0 +1,11 @@
+{
+  "appId": "com.airelectone.app",
+  "appName": "空气电子琴",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
